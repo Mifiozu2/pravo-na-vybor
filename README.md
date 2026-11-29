@@ -24,3 +24,16 @@
 https://mifiozu2.github.io/pravo-na-vybor/
 
 Этот адрес и QR начнут работать после публикации Pages.
+
+## Локации СТАНКИНа
+
+Поле использует узнаваемые названия: Вадковский, Старый и Новый корпуса, Пристройка, Фрезер, НТБ, Единый деканат, ГИЦ, студенческие объединения и Центр карьеры. Повторные визиты и сцены вроде комнаты общежития — условные игровые точки. Периметр поля не является схемой навигации.
+
+Источники названий:
+- https://stankin.ru/about/
+- https://stankin.ru/sveden/objects/
+- https://stankin.ru/studentam/edinyy-dekanat/
+- https://stankin.ru/studentam/nauchno-tekhnicheskaya-biblioteka/
+- https://priem.stankin.ru/obshchezhitie/
+- https://career.stankin.ru/
+- https://github.com/red-hara/STANKIN-tutorial — студенческий путеводитель; используется как источник привычных названий, без переноса старых правил учёбы и инструкций доступа.
